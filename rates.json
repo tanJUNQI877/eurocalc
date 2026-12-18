@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "ECB Data Portal (data-api.ecb.europa.eu), updated by scripts/update_rates.py",
   "deposit": {
-    "value": 2.5,
-    "period": "2026-09-16"
+    "value": 2.75,
+    "period": "2026-12-23"
   },
   "inflation_ea": {
     "value": 1.9,
