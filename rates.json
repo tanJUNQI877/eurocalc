@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "source": "ECB Data Portal (data-api.ecb.europa.eu), updated by scripts/update_rates.py",
   "deposit": {
     "value": 2.75,
